@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clinical Decision Cards - Aging Physiology</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; }
+.card { border: 1px solid #ccc; border-radius: 10px; padding: 15px; margin-bottom: 15px; }
+button { margin-top: 10px; padding: 8px 12px; cursor: pointer; }
+.hidden { display: none; }
+.section { margin-top: 10px; }
+</style>
+<script>
+function toggleAnswer(id) {
+  const el = document.getElementById(id);
+  el.classList.toggle("hidden");
+}
+</script>
+</head>
+<body>
+
+<h2>Clinical Decision Cards (Aging Physiology)</h2>
+
+<!-- CARD 1 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult reports difficulty rising from a chair and climbing stairs, with noticeable loss of power.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans1')">Show Rationale</button>
+
+  <div id="ans1" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Loss of type II muscle fibers and reduced motor unit recruitment.</p>
+    <p><strong>PT Exam:</strong> 30-second chair stand, sit-to-stand, or power-based functional testing.</p>
+    <p><strong>Intervention:</strong> Progressive resistance training with emphasis on power (high velocity).</p>
+    <p><strong>Safety:</strong> Monitor fatigue, joint stress, and ensure proper technique.</p>
+    <p><strong>Clinical Reasoning:</strong> Power deficits drive functional limitations; testing and training must both target rapid force production.</p>
+  </div>
+</div>
+
+<!-- CARD 2 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult reports joint stiffness, especially after inactivity, and reduced tolerance to impact activities.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans2')">Show Rationale</button>
+
+  <div id="ans2" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Decreased cartilage hydration and elasticity with increased fibrotic changes.</p>
+    <p><strong>PT Exam:</strong> Joint ROM assessment, functional mobility, and movement quality observation.</p>
+    <p><strong>Intervention:</strong> Mobility exercises, low-impact loading, and gradual progressive loading.</p>
+    <p><strong>Safety:</strong> Avoid excessive compressive forces and high-impact activities early.</p>
+    <p><strong>Clinical Reasoning:</strong> Reduced shock absorption requires controlled loading strategies to maintain joint health.</p>
+  </div>
+</div>
+
+<!-- CARD 3 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult presents with a history of fractures and decreased height over time.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans3')">Show Rationale</button>
+
+  <div id="ans3" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Decreased bone mineral density and reduced calcium/vitamin D availability.</p>
+    <p><strong>PT Exam:</strong> Balance testing, fall risk assessment, posture, and functional mobility.</p>
+    <p><strong>Intervention:</strong> Weight-bearing exercise and resistance training.</p>
+    <p><strong>Safety:</strong> Screen for fracture risk and avoid high-risk movements.</p>
+    <p><strong>Clinical Reasoning:</strong> Bone responds to load; interventions must safely stimulate osteogenesis while minimizing fracture risk.</p>
+  </div>
+</div>
+
+<!-- CARD 4 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult demonstrates slower reaction time, decreased coordination, and impaired balance.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans4')">Show Rationale</button>
+
+  <div id="ans4" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Decline in neural conduction velocity and motor neuron loss.</p>
+    <p><strong>PT Exam:</strong> Balance testing, coordination tasks, and gait assessment.</p>
+    <p><strong>Intervention:</strong> Balance training, dual-task training, and neuromuscular re-education.</p>
+    <p><strong>Safety:</strong> Fall risk mitigation and close supervision.</p>
+    <p><strong>Clinical Reasoning:</strong> Neurologic decline affects timing and coordination; interventions must challenge and retrain these systems.</p>
+  </div>
+</div>
+
+
+<!-- CARD 5 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult reports early fatigue with activity, decreased endurance, and reduced tolerance to walking longer distances.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans5')">Show Rationale</button>
+
+  <div id="ans5" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Reduced cardiac output and decreased maximal heart rate with aging.</p>
+    <p><strong>PT Exam:</strong> 6-minute walk test, heart rate response, and vital sign monitoring.</p>
+    <p><strong>Intervention:</strong> Aerobic training (moderate intensity, progressive).</p>
+    <p><strong>Safety:</strong> Monitor vitals, RPE, and screen for cardiovascular risk.</p>
+    <p><strong>Clinical Reasoning:</strong> Reduced cardiovascular capacity limits endurance; aerobic testing and training directly target this system.</p>
+  </div>
+</div>
+
+<!-- CARD 6 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult reports shortness of breath with minimal exertion and decreased ability to sustain activity.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans6')">Show Rationale</button>
+
+  <div id="ans6" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Decreased lung elasticity and reduced gas exchange efficiency.</p>
+    <p><strong>PT Exam:</strong> SpO2 monitoring, respiratory rate, and functional endurance testing.</p>
+    <p><strong>Intervention:</strong> Breathing exercises, aerobic conditioning, and pacing strategies.</p>
+    <p><strong>Safety:</strong> Monitor oxygen saturation and signs of respiratory distress.</p>
+    <p><strong>Clinical Reasoning:</strong> Impaired pulmonary function limits oxygen delivery; interventions aim to improve efficiency and tolerance.</p>
+  </div>
+</div>
+
+<!-- CARD 7 -->
+<div class="card">
+  <strong>Patient Cue:</strong>
+  <p>An older adult reports unsteadiness, especially in low light or uneven surfaces, and has experienced near falls.</p>
+
+  <div class="section">
+    <strong>Student Tasks:</strong>
+    <ul>
+      <li>1. What underlying physiologic change explains this presentation?</li>
+      <li>2. What PT examination would best assess this impairment?</li>
+      <li>3. What intervention would you prescribe?</li>
+      <li>4. What safety considerations are important?</li>
+      <li>5. Why does your exam and intervention pair well together?</li>
+    </ul>
+  </div>
+
+  <button onclick="toggleAnswer('ans7')">Show Rationale</button>
+
+  <div id="ans7" class="hidden section">
+    <strong>Rationale:</strong>
+    <p><strong>Physiology:</strong> Decline in vestibular function, proprioception, and sensory integration.</p>
+    <p><strong>PT Exam:</strong> Balance tests (Romberg, tandem stance), gait assessment, and sensory organization.</p>
+    <p><strong>Intervention:</strong> Balance training, sensory reweighting, and proprioceptive exercises.</p>
+    <p><strong>Safety:</strong> Guarding, fall prevention strategies, and environmental modification.</p>
+    <p><strong>Clinical Reasoning:</strong> Balance depends on multisensory input; interventions must challenge and retrain these systems.</p>
+  </div>
+</div>
+
+</body>
+</html>
